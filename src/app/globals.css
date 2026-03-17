@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply font-body text-dark bg-white antialiased; }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 bg-primary text-white font-semibold px-6 py-3 rounded-lg hover:bg-primary-light transition-all duration-200 text-sm;
+  }
+  .btn-accent {
+    @apply inline-flex items-center justify-center gap-2 bg-accent text-white font-semibold px-6 py-3 rounded-lg hover:bg-accent-dark transition-all duration-200 text-sm;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 border-2 border-primary text-primary font-semibold px-6 py-3 rounded-lg hover:bg-primary hover:text-white transition-all duration-200 text-sm;
+  }
+  .section-padding {
+    @apply py-16 lg:py-24;
+  }
+  .admin-card {
+    @apply bg-white rounded-xl border border-gray-200 p-5 shadow-sm;
+  }
+  .badge-gold {
+    @apply inline-flex items-center px-3 py-1 bg-accent/10 text-accent-dark text-xs font-semibold rounded-full;
+  }
+  .badge-green {
+    @apply inline-flex items-center px-3 py-1 bg-green-50 text-green-700 text-xs font-semibold rounded-full;
+  }
+  .badge-gray {
+    @apply inline-flex items-center px-3 py-1 bg-gray-100 text-gray-600 text-xs font-semibold rounded-full;
+  }
+  .input-field {
+    @apply w-full px-4 py-2.5 rounded-lg border border-gray-300 text-sm font-body focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all;
+  }
+  .label-text {
+    @apply block text-sm font-semibold text-dark mb-1.5;
+  }
+}
